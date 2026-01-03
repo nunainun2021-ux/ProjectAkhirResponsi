@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ProjectAkhir" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#F8BBD0</item>
+        <item name="colorPrimaryVariant">#F48FB1</item>
+        <item name="colorOnPrimary">#000000</item>
+
+        <item name="colorSecondary">#F48FB1</item>
+        <item name="colorSecondaryVariant">#F06292</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+
+</resources>

@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "250045581814",
+    "firebase_url": "https://project-12d95-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "project-12d95",
+    "storage_bucket": "project-12d95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250045581814:android:567a04df8d84486f001fd7",
+        "android_client_info": {
+          "package_name": "com.eka.projectakhir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmp-yPCuzNK-hOoU7TsdauaieJDX9XVm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250045581814:android:5fce2642094fc8d7001fd7",
+        "android_client_info": {
+          "package_name": "com.eka.projectpmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmp-yPCuzNK-hOoU7TsdauaieJDX9XVm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
